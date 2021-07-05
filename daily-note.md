@@ -25,3 +25,6 @@ https://www.jianshu.com/p/9e4ccd705709
 
 # 7.4
 volatile，synchronized，look修饰
+
+# 7.5
+LRU Redis,OS文件管理等,继续补充
