@@ -38,6 +38,6 @@ Idea
 
 
 #8.2
-问题1   数据集
-问题2   AST构建   https://stackoverflow.com/questions/20250702/build-ast-from-c-code
-问题3   打标签
+问题1   dg-master和llvm-slicing-master项目数据集，以及两个项目的代码结构，包的组成。
+问题2   Clang构建AST，Clang的libclang接口。    参开文献https://stackoverflow.com/questions/20250702/build-ast-from-c-code
+问题3   给切片文件打上漏洞位置标签。具体怎么表示
