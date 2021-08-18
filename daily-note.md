@@ -76,4 +76,5 @@ ES代替MySQL搜索 原理
 Redis 缓存
 Kafka 解决什么问题
 项目中ES具体怎么实现的
-
+项目中的Redis事务
+cookie和session
