@@ -30,17 +30,17 @@ volatile，synchronized，look修饰
 LRU Redis,OS文件管理等,继续补充
 常见的类，方法。 redis数据结构
 
-#7.26
+# 7.26
 数组数组
 
 
-#8.2
+# 8.2
 问题1   数据集
 问题2   AST构建   https://stackoverflow.com/questions/20250702/build-ast-from-c-code
 问题3   打标签
 
 
-#8.13
+# 8.13
 Hacker News：非常棒的针对编程的链接聚合网站
 Programming reddit：同上
 MSDN：微软相关的官方技术集中地，主要是文档类
@@ -56,7 +56,7 @@ https://www.runoob.com/w3cnote/github-tools.html
 
 
 
-#8.17
+# 8.17
 String中的hashcode以及toString  （重写hashcode，equals方法）
  IO NIO BIO AIO select epoll
 Object方法 hashcode() equals() toString() getClass() wait notify() notifyAll() finalize()
