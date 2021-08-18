@@ -78,3 +78,7 @@ Kafka 解决什么问题
 项目中ES具体怎么实现的
 项目中的Redis事务
 cookie和session
+
+redis分布式锁
+处理线上问题的思路
+静态单元测试
