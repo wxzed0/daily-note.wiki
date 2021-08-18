@@ -52,3 +52,20 @@ GitHub：全球最大的源代码管理平台，很多知名开源项目都在�
 OpenStack等免费的it电子书：http://it-ebooks.info/
 DevStore:开发者服务商店
 https://www.runoob.com/w3cnote/github-tools.html
+
+
+
+
+#8.17
+String中的hashcode以及toString  （重写hashcode，equals方法）
+ IO NIO BIO AIO select epoll
+Object方法 hashcode() equals() toString() getClass() wait notify() notifyAll() finalize()
+对象序列化前后 == 还是equals
+接口和抽象类
+设计模式
+查找排序算法
+数据库什么时候走索引
+B树B+树详细对比
+SQL五种连接
+数据库锁
+同步 异步 阻塞 非阻塞
