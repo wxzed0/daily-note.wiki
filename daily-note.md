@@ -71,6 +71,7 @@ SQL五种连接
 同步 异步 阻塞 非阻塞
 
 # 8.18
+ES scroll 代替最初的MySQL分页对象 分页
 Trie实现敏感词过滤
 ES代替MySQL搜索 原理
 Redis 缓存
