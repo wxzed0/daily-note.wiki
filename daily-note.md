@@ -97,3 +97,8 @@ Spring
 快速失败和安全失败
 对象监视器
 new一个对象
+
+# 9.6
+ES倒排索引底层基于Lucence的FST数据结构
+query then fetch
+：Redis 是单进程单线程的，redis 利用队列技术将并发访问变为串行访问，
